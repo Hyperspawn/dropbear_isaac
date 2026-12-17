@@ -4,6 +4,10 @@
 
 [![code: PolyForm Noncommercial](https://img.shields.io/badge/code-PolyForm%20Noncommercial%201.0-1f6feb)](LICENSE) [![assets: CC BY-NC-SA 4.0](https://img.shields.io/badge/assets-CC%20BY--NC--SA%204.0-8250df)](LICENSE-ASSETS)
 
+> **This repository has no code.** The README below is the 2025 Isaac Lab project, which lives in
+> [dropbear_rl](https://github.com/Hyperspawn/dropbear_rl) (`source/dropbear_rl_lab`). The current robot (v2) is trained in
+> [dropbear-wbc](https://github.com/Hyperspawn/dropbear-wbc).
+
 
 <div align="center">
 
@@ -53,8 +57,8 @@ Follow the official [Isaac Lab installation guide](https://isaac-sim.github.io/I
 ### 2. Clone and Install Dropbear RL Lab
 
 ```bash
-git clone https://github.com/hyperspawn/dropbear_rl_lab.git
-cd dropbear_rl_lab
+git clone https://github.com/Hyperspawn/dropbear_rl.git
+cd dropbear_rl
 
 # Install dependencies for video recording
 C:\isaac-sim\python.bat -m pip install moviepy
