@@ -22,7 +22,7 @@
 
 *by Hyperspawn Robotics*
 
-<img src="media/gallery/images/dropbear_isaac_lab.png" alt="Dropbear Training Environment" width="800"/>
+<img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_isaac_lab.png" alt="Dropbear Training Environment" width="800"/>
 
 </div>
 
@@ -76,7 +76,7 @@ C:\isaac-sim\python.bat scripts/rsl_rl/play.py --task Isaac-Velocity-Dropbear-Pl
 ## 🎮 Quick Start
 
 <div align="center">
-<img src="media/gallery/images/dropbear_isaaclab.png" alt="Dropbear Isaac Lab Environment" width="600"/>
+<img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_isaaclab.png" alt="Dropbear Isaac Lab Environment" width="600"/>
 </div>
 
 
@@ -202,7 +202,7 @@ Monitor training progress through:
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [contribution guidelines](CONTRIBUTING.md) for details.
+We welcome contributions! Please see our [contribution guidelines](https://github.com/Hyperspawn/.github/blob/main/CONTRIBUTING.md) for details.
 
 ### Development Setup
 
@@ -226,16 +226,16 @@ isort source/dropbear_rl_lab/
 
 <table>
 <tr>
-<td><img src="media/gallery/images/dropbear_usd_wip (15).png" alt="Assembly WIP 1" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (24).png" alt="Assembly WIP 2" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (23).png" alt="Assembly WIP 3" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (18).png" alt="Assembly WIP 4" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(15).png" alt="Assembly WIP 1" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(24).png" alt="Assembly WIP 2" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(23).png" alt="Assembly WIP 3" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(18).png" alt="Assembly WIP 4" width="200"/></td>
 </tr>
 <tr>
-<td><img src="media/gallery/images/dropbear_usd_wip (33).png" alt="Assembly WIP 5" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (10).png" alt="Joint Setup" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (5).png" alt="Rigging Process" width="200"/></td>
-<td><img src="media/gallery/images/dropbear_usd_wip (38).png" alt="Final Assembly" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(33).png" alt="Assembly WIP 5" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(10).png" alt="Joint Setup" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(5).png" alt="Rigging Process" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/images/dropbear_usd_wip%20(38).png" alt="Final Assembly" width="200"/></td>
 </tr>
 </table>
 
@@ -243,12 +243,12 @@ isort source/dropbear_rl_lab/
 ### 🎬 Video Demonstrations
 
 #### Development Process
-<video width="400" controls style="display: inline-block; margin-right: 10px;"><source src="media/gallery/videos/wip_isaac_sim (1).mp4" type="video/mp4">Your browser does not support the video tag.</video><video width="400" controls style="display: inline-block;"><source src="media/gallery/videos/wip_isaac_sim (2).mp4" type="video/mp4">Your browser does not support the video tag.</video>
+<video width="400" controls style="display: inline-block; margin-right: 10px;"><source src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/videos/wip_isaac_sim%20(1).mp4" type="video/mp4">Your browser does not support the video tag.</video><video width="400" controls style="display: inline-block;"><source src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/videos/wip_isaac_sim%20(2).mp4" type="video/mp4">Your browser does not support the video tag.</video>
 
 #### New Dropbear Training Environment
 Training videos are automatically generated in `logs/rsl_rl/*/videos/play/` during policy evaluation.
 
-<td><img src="media\gallery\videos\isaac_lab_random_weights_dropbear.gif" alt="New Dropbear Training Environment" width="300"/></td>
+<td><img src="https://raw.githubusercontent.com/Hyperspawn/dropbear_rl/master/media/gallery/videos/isaac_lab_random_weights_dropbear.gif" alt="New Dropbear Training Environment" width="300"/></td>
 
 *You will start fresh with random weights and training video showing random locomotion policy*
 </div>
